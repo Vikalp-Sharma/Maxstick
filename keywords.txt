@@ -1,0 +1,11 @@
+Maxstick	KEYWORD1
+start	KEYWORD2
+end	KEYWORD2
+update	KEYWORD2
+calibrate	KEYWORD2
+setCalibration	KEYWORD2
+left	KEYWORD2
+right	KEYWORD2
+forward	KEYWORD2
+backward	KEYWORD2
+push	KEYWORD2
